@@ -23,7 +23,9 @@ describe('SettingsForm (Round 2 - Precise Workflow)', () => {
     await user.click(screen.getByRole('button', { name: /save settings/i }));
 
     await waitFor(() => {
-      expect(screen.getByRole('alert', { name: /full name must be at least 2 characters/i })).toBeInTheDocument();
+      const alert = screen.getByText(/full name must be at least 2 characters/i);
+      expect(alert).toBeInTheDocument();
+      expect(alert).toHaveAttribute('role', 'alert');
     });
 
     expect(nameInput).toHaveAttribute('aria-invalid', 'true');
