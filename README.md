@@ -82,6 +82,16 @@ Because "I use AI" is table-stakes clerk talk in 2026—— every candidate says
 
 
 
+## 📸 Screenshots
+
+The drill in action — same form, two very different prompts behind it. Captured from the local build.
+
+| Clean slate | After saving |
+|---|---|
+| <img src="docs/screenshots/settings-clean.png" width="680" alt="Settings form — clean state"> | <img src="docs/screenshots/settings-invalid.png" width="680" alt="Settings form — validation errors after submit with invalid email"> |
+
+Full-res images in `docs/screenshots/` (`settings-submitted.png` shows the intermediate state)。
+
 ## Getting started
 
 ```bash
